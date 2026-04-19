@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px; }
+        .contact-info { background: #f9f9f9; padding: 30px; border-radius: 15px; }
+        .social-link { font-size: 1.5rem; margin-right: 15px; color: #4a148c; transition: 0.3s; }
+        .social-link:hover { color: #d4af37; }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a><a href="about.html">About</a>
+    <a href="benefits.html">Benefits</a><a href="order.html">Order</a><a href="contact.html">Contact</a>
+</div>
+
+<div class="container">
+    <h1>Get In Touch With Us</h1>
+    <p>Have questions about our products or need help with your order? Our team is here to support your journey to better health.</p>
+
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h3>Contact Details</h3>
+            <p><i class="fas fa-phone"></i> <strong>Bernice:</strong> +266 62230126 / 57230126</p>
+            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> support@blossomwellness.com</p>
+            <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Mon - Fri: 08:00 - 18:00</p>
+            
+            <div style="margin-top: 20px;">
+                <a href="https://wa.me/26662230126" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="contact-info">
+            <h3>Send a Message</h3>
+            <form>
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 10px; margin-bottom: 10px;"><br>
+                <textarea placeholder="How can we help?" rows="4" style="width: 100%; padding: 10px; margin-bottom: 10px;"></textarea><br>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
